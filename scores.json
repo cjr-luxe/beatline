@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-11-29T19:38:34.397Z",
+  "generatedAt": "2026-11-30T01:41:11.188Z",
   "games": [
+    {
+      "away": "LV",
+      "home": "CLE",
+      "ascore": "0",
+      "hscore": "0",
+      "status": "Q1 · 6:10",
+      "live": true
+    },
     {
       "away": "NO",
       "home": "CIN",
-      "ascore": "0",
-      "hscore": "9",
-      "status": "Q3 · 12:46",
-      "live": true
+      "ascore": "9",
+      "hscore": "19",
+      "status": "FINAL",
+      "live": false
     },
     {
       "away": "NYG",
       "home": "IND",
-      "ascore": "20",
-      "hscore": "23",
-      "status": "HALF",
-      "live": true
+      "ascore": "34",
+      "hscore": "30",
+      "status": "FINAL",
+      "live": false
     },
     {
       "away": "NYJ",
       "home": "MIA",
-      "ascore": "17",
-      "hscore": "3",
-      "status": "Q2 · 1:26",
-      "live": true
+      "ascore": "23",
+      "hscore": "12",
+      "status": "FINAL",
+      "live": false
     },
     {
       "away": "ATL",
       "home": "MIN",
-      "ascore": "7",
-      "hscore": "14",
-      "status": "HALF",
-      "live": true
+      "ascore": "14",
+      "hscore": "28",
+      "status": "FINAL",
+      "live": false
     },
     {
       "away": "TEN",
       "home": "JAX",
-      "ascore": "10",
-      "hscore": "28",
-      "status": "HALF",
-      "live": true
+      "ascore": "20",
+      "hscore": "37",
+      "status": "FINAL",
+      "live": false
     },
     {
       "away": "BAL",
       "home": "HOU",
-      "ascore": "13",
-      "hscore": "6",
-      "status": "HALF",
-      "live": true
+      "ascore": "23",
+      "hscore": "26",
+      "status": "FINAL/OT",
+      "live": false
     },
     {
       "away": "NE",
       "home": "LAC",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 4:05",
+      "ascore": "35",
+      "hscore": "10",
+      "status": "FINAL",
       "live": false
     },
     {
       "away": "WSH",
       "home": "ARI",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 4:25",
+      "ascore": "27",
+      "hscore": "17",
+      "status": "FINAL",
       "live": false
     },
     {
       "away": "SEA",
       "home": "SF",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 4:25",
-      "live": false
-    },
-    {
-      "away": "LV",
-      "home": "CLE",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 8:20",
+      "ascore": "17",
+      "hscore": "20",
+      "status": "FINAL",
       "live": false
     },
     {
