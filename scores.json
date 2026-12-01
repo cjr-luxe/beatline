@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2026-11-30T23:47:06.896Z",
+  "generatedAt": "2026-12-01T12:40:16.980Z",
   "games": [
-    {
-      "away": "CAR",
-      "home": "TB",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "MON 8:15",
-      "live": false
-    },
     {
       "away": "GB",
       "home": "LAR",
@@ -126,6 +118,14 @@
       "home": "CLE",
       "ascore": "16",
       "hscore": "13",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "CAR",
+      "home": "TB",
+      "ascore": "38",
+      "hscore": "20",
       "status": "FINAL",
       "live": false
     }
