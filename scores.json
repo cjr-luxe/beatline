@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T14:00:10.672Z",
+  "generatedAt": "2026-12-04T08:28:04.404Z",
   "games": [
     {
       "away": "KC",
       "home": "LAR",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "THU 8:15",
+      "ascore": "17",
+      "hscore": "10",
+      "status": "FINAL",
       "live": false
     },
     {
