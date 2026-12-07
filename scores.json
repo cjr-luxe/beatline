@@ -1,36 +1,12 @@
 {
-  "generatedAt": "2026-12-06T22:08:17.411Z",
+  "generatedAt": "2026-12-07T03:51:53.244Z",
   "games": [
     {
-      "away": "MIA",
-      "home": "DEN",
-      "ascore": "3",
-      "hscore": "13",
-      "status": "Q2 · 7:19",
-      "live": true
-    },
-    {
-      "away": "PHI",
-      "home": "ARI",
-      "ascore": "21",
-      "hscore": "14",
-      "status": "Q2 · 7:18",
-      "live": true
-    },
-    {
-      "away": "CAR",
-      "home": "MIN",
-      "ascore": "0",
+      "away": "HOU",
+      "home": "PIT",
+      "ascore": "10",
       "hscore": "10",
-      "status": "Q2 · 12:42",
-      "live": true
-    },
-    {
-      "away": "BUF",
-      "home": "NE",
-      "ascore": "7",
-      "hscore": "7",
-      "status": "Q2 · 15:00",
+      "status": "Q4 · 4:38",
       "live": true
     },
     {
@@ -90,11 +66,35 @@
       "live": false
     },
     {
-      "away": "HOU",
-      "home": "PIT",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 8:20",
+      "away": "MIA",
+      "home": "DEN",
+      "ascore": "10",
+      "hscore": "41",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "PHI",
+      "home": "ARI",
+      "ascore": "38",
+      "hscore": "39",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "CAR",
+      "home": "MIN",
+      "ascore": "17",
+      "hscore": "30",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "BUF",
+      "home": "NE",
+      "ascore": "24",
+      "hscore": "26",
+      "status": "FINAL",
       "live": false
     },
     {
