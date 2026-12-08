@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2026-12-08T03:52:29.998Z",
+  "generatedAt": "2026-12-08T14:59:16.422Z",
   "games": [
-    {
-      "away": "DAL",
-      "home": "SEA",
-      "ascore": "10",
-      "hscore": "36",
-      "status": "Q4 · 4:15",
-      "live": true
-    },
     {
       "away": "KC",
       "home": "LAR",
@@ -110,6 +102,14 @@
       "home": "PIT",
       "ascore": "10",
       "hscore": "13",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "DAL",
+      "home": "SEA",
+      "ascore": "10",
+      "hscore": "36",
       "status": "FINAL",
       "live": false
     }
