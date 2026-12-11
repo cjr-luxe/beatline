@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T20:23:55.698Z",
+  "generatedAt": "2026-12-11T10:41:50.888Z",
   "games": [
     {
       "away": "MIN",
       "home": "NE",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "THU 8:15",
+      "ascore": "10",
+      "hscore": "9",
+      "status": "FINAL",
       "live": false
     },
     {
