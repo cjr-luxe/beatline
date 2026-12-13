@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2026-12-12T19:02:23.798Z",
+  "generatedAt": "2026-12-13T08:16:32.640Z",
   "games": [
-    {
-      "away": "MIN",
-      "home": "NE",
-      "ascore": "10",
-      "hscore": "9",
-      "status": "FINAL",
-      "live": false
-    },
     {
       "away": "KC",
       "home": "CIN",
@@ -111,6 +103,14 @@
       "ascore": "—",
       "hscore": "—",
       "status": "SUN 8:20",
+      "live": false
+    },
+    {
+      "away": "MIN",
+      "home": "NE",
+      "ascore": "10",
+      "hscore": "9",
+      "status": "FINAL",
       "live": false
     },
     {
