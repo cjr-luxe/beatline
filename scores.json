@@ -1,29 +1,21 @@
 {
-  "generatedAt": "2026-12-14T00:16:03.594Z",
+  "generatedAt": "2026-12-14T14:59:29.438Z",
   "games": [
     {
-      "away": "LAC",
-      "home": "LV",
-      "ascore": "41",
-      "hscore": "18",
-      "status": "FINAL",
+      "away": "PIT",
+      "home": "JAX",
+      "ascore": "—",
+      "hscore": "—",
+      "status": "MON 8:15",
       "live": false
     },
     {
-      "away": "LAR",
-      "home": "SF",
-      "ascore": "12",
-      "hscore": "27",
-      "status": "Q4 · 0:42",
-      "live": true
-    },
-    {
-      "away": "NYG",
-      "home": "SEA",
+      "away": "MIN",
+      "home": "NE",
       "ascore": "10",
-      "hscore": "38",
-      "status": "Q4 · 7:33",
-      "live": true
+      "hscore": "9",
+      "status": "FINAL",
+      "live": false
     },
     {
       "away": "KC",
@@ -98,27 +90,35 @@
       "live": false
     },
     {
-      "away": "BUF",
-      "home": "GB",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 8:20",
-      "live": false
-    },
-    {
-      "away": "MIN",
-      "home": "NE",
-      "ascore": "10",
-      "hscore": "9",
+      "away": "LAC",
+      "home": "LV",
+      "ascore": "41",
+      "hscore": "18",
       "status": "FINAL",
       "live": false
     },
     {
-      "away": "PIT",
-      "home": "JAX",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "MON 8:15",
+      "away": "LAR",
+      "home": "SF",
+      "ascore": "12",
+      "hscore": "27",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "NYG",
+      "home": "SEA",
+      "ascore": "10",
+      "hscore": "38",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "BUF",
+      "home": "GB",
+      "ascore": "40",
+      "hscore": "37",
+      "status": "FINAL",
       "live": false
     }
   ]
