@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2026-12-14T14:59:29.438Z",
+  "generatedAt": "2026-12-15T11:50:44.041Z",
   "games": [
-    {
-      "away": "PIT",
-      "home": "JAX",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "MON 8:15",
-      "live": false
-    },
     {
       "away": "MIN",
       "home": "NE",
@@ -118,6 +110,14 @@
       "home": "GB",
       "ascore": "40",
       "hscore": "37",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "PIT",
+      "home": "JAX",
+      "ascore": "9",
+      "hscore": "27",
       "status": "FINAL",
       "live": false
     }
