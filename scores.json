@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2026-12-19T00:56:55.907Z",
+  "generatedAt": "2026-12-19T05:51:11.424Z",
   "games": [
-    {
-      "away": "SF",
-      "home": "LAC",
-      "ascore": "31",
-      "hscore": "21",
-      "status": "FINAL",
-      "live": false
-    },
     {
       "away": "SEA",
       "home": "PHI",
@@ -23,6 +15,14 @@
       "ascore": "—",
       "hscore": "—",
       "status": "SAT 8:20",
+      "live": false
+    },
+    {
+      "away": "SF",
+      "home": "LAC",
+      "ascore": "31",
+      "hscore": "21",
+      "status": "FINAL",
       "live": false
     },
     {
