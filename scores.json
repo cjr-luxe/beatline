@@ -1,92 +1,92 @@
 {
-  "generatedAt": "2026-12-20T18:01:26.453Z",
+  "generatedAt": "2026-12-20T21:59:20.286Z",
   "games": [
+    {
+      "away": "NYJ",
+      "home": "ARI",
+      "ascore": "10",
+      "hscore": "0",
+      "status": "Q2 · 10:01",
+      "live": true
+    },
+    {
+      "away": "DEN",
+      "home": "LV",
+      "ascore": "10",
+      "hscore": "3",
+      "status": "Q2 · 14:56",
+      "live": true
+    },
+    {
+      "away": "DAL",
+      "home": "LAR",
+      "ascore": "0",
+      "hscore": "0",
+      "status": "Q2 · 14:28",
+      "live": true
+    },
     {
       "away": "MIA",
       "home": "GB",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 1:00",
+      "ascore": "7",
+      "hscore": "28",
+      "status": "FINAL",
       "live": false
     },
     {
       "away": "IND",
       "home": "TEN",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 1:00",
+      "ascore": "14",
+      "hscore": "20",
+      "status": "FINAL",
       "live": false
     },
     {
       "away": "CLE",
       "home": "NYG",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 1:00",
+      "ascore": "13",
+      "hscore": "21",
+      "status": "FINAL",
       "live": false
     },
     {
       "away": "BAL",
       "home": "PIT",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 1:00",
+      "ascore": "13",
+      "hscore": "13",
+      "status": "FINAL/OT",
       "live": false
     },
     {
       "away": "NO",
       "home": "TB",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 1:00",
+      "ascore": "32",
+      "hscore": "20",
+      "status": "FINAL",
       "live": false
     },
     {
       "away": "ATL",
       "home": "WSH",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 1:00",
+      "ascore": "22",
+      "hscore": "21",
+      "status": "FINAL",
       "live": false
     },
     {
       "away": "CIN",
       "home": "CAR",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 1:00",
+      "ascore": "20",
+      "hscore": "45",
+      "status": "FINAL",
       "live": false
     },
     {
       "away": "JAX",
       "home": "HOU",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 1:00",
-      "live": false
-    },
-    {
-      "away": "NYJ",
-      "home": "ARI",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 4:05",
-      "live": false
-    },
-    {
-      "away": "DEN",
-      "home": "LV",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 4:25",
-      "live": false
-    },
-    {
-      "away": "DAL",
-      "home": "LAR",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 4:25",
+      "ascore": "16",
+      "hscore": "10",
+      "status": "FINAL",
       "live": false
     },
     {
