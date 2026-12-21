@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-21T00:54:43.016Z",
+  "generatedAt": "2026-12-21T06:34:34.450Z",
   "games": [
+    {
+      "away": "NE",
+      "home": "KC",
+      "ascore": "—",
+      "hscore": "—",
+      "status": "MON 8:15",
+      "live": false
+    },
+    {
+      "away": "SF",
+      "home": "LAC",
+      "ascore": "31",
+      "hscore": "21",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "SEA",
+      "home": "PHI",
+      "ascore": "25",
+      "hscore": "17",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "CHI",
+      "home": "BUF",
+      "ascore": "28",
+      "hscore": "34",
+      "status": "FINAL",
+      "live": false
+    },
     {
       "away": "MIA",
       "home": "GB",
@@ -92,41 +124,9 @@
     {
       "away": "DET",
       "home": "MIN",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 8:20",
-      "live": false
-    },
-    {
-      "away": "SF",
-      "home": "LAC",
-      "ascore": "31",
-      "hscore": "21",
+      "ascore": "27",
+      "hscore": "24",
       "status": "FINAL",
-      "live": false
-    },
-    {
-      "away": "SEA",
-      "home": "PHI",
-      "ascore": "25",
-      "hscore": "17",
-      "status": "FINAL",
-      "live": false
-    },
-    {
-      "away": "CHI",
-      "home": "BUF",
-      "ascore": "28",
-      "hscore": "34",
-      "status": "FINAL",
-      "live": false
-    },
-    {
-      "away": "NE",
-      "home": "KC",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "MON 8:15",
       "live": false
     }
   ]
