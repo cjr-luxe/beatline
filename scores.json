@@ -1,30 +1,6 @@
 {
-  "generatedAt": "2026-12-20T21:59:20.286Z",
+  "generatedAt": "2026-12-21T00:54:43.016Z",
   "games": [
-    {
-      "away": "NYJ",
-      "home": "ARI",
-      "ascore": "10",
-      "hscore": "0",
-      "status": "Q2 · 10:01",
-      "live": true
-    },
-    {
-      "away": "DEN",
-      "home": "LV",
-      "ascore": "10",
-      "hscore": "3",
-      "status": "Q2 · 14:56",
-      "live": true
-    },
-    {
-      "away": "DAL",
-      "home": "LAR",
-      "ascore": "0",
-      "hscore": "0",
-      "status": "Q2 · 14:28",
-      "live": true
-    },
     {
       "away": "MIA",
       "home": "GB",
@@ -86,6 +62,30 @@
       "home": "HOU",
       "ascore": "16",
       "hscore": "10",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "NYJ",
+      "home": "ARI",
+      "ascore": "35",
+      "hscore": "14",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "DEN",
+      "home": "LV",
+      "ascore": "31",
+      "hscore": "30",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "DAL",
+      "home": "LAR",
+      "ascore": "23",
+      "hscore": "30",
       "status": "FINAL",
       "live": false
     },
