@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2026-12-25T02:50:01.166Z",
+  "generatedAt": "2026-12-25T09:38:43.315Z",
   "games": [
-    {
-      "away": "HOU",
-      "home": "PHI",
-      "ascore": "10",
-      "hscore": "7",
-      "status": "HALF",
-      "live": true
-    },
     {
       "away": "GB",
       "home": "CHI",
@@ -31,6 +23,14 @@
       "ascore": "—",
       "hscore": "—",
       "status": "FRI 8:15",
+      "live": false
+    },
+    {
+      "away": "HOU",
+      "home": "PHI",
+      "ascore": "17",
+      "hscore": "13",
+      "status": "FINAL",
       "live": false
     },
     {
