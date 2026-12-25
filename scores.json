@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-25T16:55:45.664Z",
+  "generatedAt": "2026-12-25T21:43:53.745Z",
   "games": [
     {
       "away": "GB",
       "home": "CHI",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "FRI 1:00",
+      "ascore": "19",
+      "hscore": "21",
+      "status": "FINAL",
       "live": false
     },
     {
       "away": "BUF",
       "home": "DEN",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "FRI 4:30",
-      "live": false
+      "ascore": "0",
+      "hscore": "0",
+      "status": "Q1 · 13:40",
+      "live": true
     },
     {
       "away": "LAR",
