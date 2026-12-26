@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-25T21:43:53.745Z",
+  "generatedAt": "2026-12-26T01:54:10.496Z",
   "games": [
+    {
+      "away": "LAR",
+      "home": "SEA",
+      "ascore": "7",
+      "hscore": "3",
+      "status": "Q2 · 15:00",
+      "live": true
+    },
     {
       "away": "GB",
       "home": "CHI",
@@ -12,17 +20,9 @@
     {
       "away": "BUF",
       "home": "DEN",
-      "ascore": "0",
-      "hscore": "0",
-      "status": "Q1 · 13:40",
-      "live": true
-    },
-    {
-      "away": "LAR",
-      "home": "SEA",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "FRI 8:15",
+      "ascore": "24",
+      "hscore": "20",
+      "status": "FINAL",
       "live": false
     },
     {
