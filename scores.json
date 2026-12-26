@@ -1,13 +1,29 @@
 {
-  "generatedAt": "2026-12-26T01:54:10.496Z",
+  "generatedAt": "2026-12-26T07:55:10.622Z",
   "games": [
     {
-      "away": "LAR",
-      "home": "SEA",
-      "ascore": "7",
-      "hscore": "3",
-      "status": "Q2 · 15:00",
-      "live": true
+      "away": "CIN",
+      "home": "IND",
+      "ascore": "—",
+      "hscore": "—",
+      "status": "SAT 4:30",
+      "live": false
+    },
+    {
+      "away": "WSH",
+      "home": "MIN",
+      "ascore": "—",
+      "hscore": "—",
+      "status": "SAT 8:00",
+      "live": false
+    },
+    {
+      "away": "HOU",
+      "home": "PHI",
+      "ascore": "17",
+      "hscore": "13",
+      "status": "FINAL",
+      "live": false
     },
     {
       "away": "GB",
@@ -26,27 +42,11 @@
       "live": false
     },
     {
-      "away": "HOU",
-      "home": "PHI",
-      "ascore": "17",
-      "hscore": "13",
+      "away": "LAR",
+      "home": "SEA",
+      "ascore": "13",
+      "hscore": "20",
       "status": "FINAL",
-      "live": false
-    },
-    {
-      "away": "CIN",
-      "home": "IND",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SAT 4:30",
-      "live": false
-    },
-    {
-      "away": "WSH",
-      "home": "MIN",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SAT 8:00",
       "live": false
     },
     {
