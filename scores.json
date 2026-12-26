@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-26T19:11:11.920Z",
+  "generatedAt": "2026-12-26T23:12:30.315Z",
   "games": [
     {
       "away": "CIN",
       "home": "IND",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SAT 4:30",
-      "live": false
+      "ascore": "20",
+      "hscore": "16",
+      "status": "Q3 · 14:54",
+      "live": true
     },
     {
       "away": "WSH",
