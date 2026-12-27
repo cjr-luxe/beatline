@@ -1,68 +1,68 @@
 {
-  "generatedAt": "2026-12-27T17:09:49.900Z",
+  "generatedAt": "2026-12-27T21:38:42.072Z",
   "games": [
-    {
-      "away": "TB",
-      "home": "ATL",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 1:00",
-      "live": false
-    },
-    {
-      "away": "LAC",
-      "home": "MIA",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 1:00",
-      "live": false
-    },
-    {
-      "away": "ARI",
-      "home": "NO",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 1:00",
-      "live": false
-    },
-    {
-      "away": "NE",
-      "home": "NYJ",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 1:00",
-      "live": false
-    },
-    {
-      "away": "CAR",
-      "home": "PIT",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 1:00",
-      "live": false
-    },
     {
       "away": "CLE",
       "home": "BAL",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 1:00",
+      "ascore": "20",
+      "hscore": "23",
+      "status": "FINAL/OT",
       "live": false
     },
     {
       "away": "TEN",
       "home": "LV",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 4:05",
-      "live": false
+      "ascore": "0",
+      "hscore": "3",
+      "status": "Q1 · 1:18",
+      "live": true
     },
     {
       "away": "SF",
       "home": "KC",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 4:25",
+      "ascore": "3",
+      "hscore": "0",
+      "status": "Q1 · 7:03",
+      "live": true
+    },
+    {
+      "away": "TB",
+      "home": "ATL",
+      "ascore": "26",
+      "hscore": "9",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "LAC",
+      "home": "MIA",
+      "ascore": "22",
+      "hscore": "20",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "ARI",
+      "home": "NO",
+      "ascore": "16",
+      "hscore": "41",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "NE",
+      "home": "NYJ",
+      "ascore": "0",
+      "hscore": "34",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "CAR",
+      "home": "PIT",
+      "ascore": "16",
+      "hscore": "6",
+      "status": "FINAL",
       "live": false
     },
     {
