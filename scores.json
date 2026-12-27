@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-26T23:12:30.315Z",
+  "generatedAt": "2026-12-27T03:07:06.002Z",
   "games": [
-    {
-      "away": "CIN",
-      "home": "IND",
-      "ascore": "20",
-      "hscore": "16",
-      "status": "Q3 · 14:54",
-      "live": true
-    },
     {
       "away": "WSH",
       "home": "MIN",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SAT 8:00",
+      "ascore": "10",
+      "hscore": "10",
+      "status": "Q3 · 4:58",
+      "live": true
+    },
+    {
+      "away": "CIN",
+      "home": "IND",
+      "ascore": "41",
+      "hscore": "23",
+      "status": "FINAL",
       "live": false
     },
     {
