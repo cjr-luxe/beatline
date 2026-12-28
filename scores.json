@@ -1,13 +1,61 @@
 {
-  "generatedAt": "2026-12-28T01:46:52.353Z",
+  "generatedAt": "2026-12-28T08:57:04.388Z",
   "games": [
     {
-      "away": "JAX",
-      "home": "DAL",
-      "ascore": "7",
-      "hscore": "0",
-      "status": "Q1 · 8:36",
-      "live": true
+      "away": "NYG",
+      "home": "DET",
+      "ascore": "—",
+      "hscore": "—",
+      "status": "MON 8:15",
+      "live": false
+    },
+    {
+      "away": "HOU",
+      "home": "PHI",
+      "ascore": "17",
+      "hscore": "13",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "GB",
+      "home": "CHI",
+      "ascore": "19",
+      "hscore": "21",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "BUF",
+      "home": "DEN",
+      "ascore": "24",
+      "hscore": "20",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "LAR",
+      "home": "SEA",
+      "ascore": "13",
+      "hscore": "20",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "CIN",
+      "home": "IND",
+      "ascore": "41",
+      "hscore": "23",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "WSH",
+      "home": "MIN",
+      "ascore": "17",
+      "hscore": "10",
+      "status": "FINAL",
+      "live": false
     },
     {
       "away": "TB",
@@ -74,59 +122,11 @@
       "live": false
     },
     {
-      "away": "HOU",
-      "home": "PHI",
-      "ascore": "17",
-      "hscore": "13",
+      "away": "JAX",
+      "home": "DAL",
+      "ascore": "30",
+      "hscore": "24",
       "status": "FINAL",
-      "live": false
-    },
-    {
-      "away": "GB",
-      "home": "CHI",
-      "ascore": "19",
-      "hscore": "21",
-      "status": "FINAL",
-      "live": false
-    },
-    {
-      "away": "BUF",
-      "home": "DEN",
-      "ascore": "24",
-      "hscore": "20",
-      "status": "FINAL",
-      "live": false
-    },
-    {
-      "away": "LAR",
-      "home": "SEA",
-      "ascore": "13",
-      "hscore": "20",
-      "status": "FINAL",
-      "live": false
-    },
-    {
-      "away": "CIN",
-      "home": "IND",
-      "ascore": "41",
-      "hscore": "23",
-      "status": "FINAL",
-      "live": false
-    },
-    {
-      "away": "WSH",
-      "home": "MIN",
-      "ascore": "17",
-      "hscore": "10",
-      "status": "FINAL",
-      "live": false
-    },
-    {
-      "away": "NYG",
-      "home": "DET",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "MON 8:15",
       "live": false
     }
   ]
