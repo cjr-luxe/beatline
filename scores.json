@@ -1,28 +1,12 @@
 {
-  "generatedAt": "2026-12-27T21:38:42.072Z",
+  "generatedAt": "2026-12-28T01:46:52.353Z",
   "games": [
     {
-      "away": "CLE",
-      "home": "BAL",
-      "ascore": "20",
-      "hscore": "23",
-      "status": "FINAL/OT",
-      "live": false
-    },
-    {
-      "away": "TEN",
-      "home": "LV",
-      "ascore": "0",
-      "hscore": "3",
-      "status": "Q1 · 1:18",
-      "live": true
-    },
-    {
-      "away": "SF",
-      "home": "KC",
-      "ascore": "3",
+      "away": "JAX",
+      "home": "DAL",
+      "ascore": "7",
       "hscore": "0",
-      "status": "Q1 · 7:03",
+      "status": "Q1 · 8:36",
       "live": true
     },
     {
@@ -66,11 +50,27 @@
       "live": false
     },
     {
-      "away": "JAX",
-      "home": "DAL",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "SUN 8:20",
+      "away": "CLE",
+      "home": "BAL",
+      "ascore": "20",
+      "hscore": "23",
+      "status": "FINAL/OT",
+      "live": false
+    },
+    {
+      "away": "TEN",
+      "home": "LV",
+      "ascore": "10",
+      "hscore": "16",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "SF",
+      "home": "KC",
+      "ascore": "9",
+      "hscore": "20",
+      "status": "FINAL",
       "live": false
     },
     {
