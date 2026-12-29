@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2026-12-29T02:39:54.489Z",
+  "generatedAt": "2026-12-29T10:10:47.578Z",
   "games": [
-    {
-      "away": "NYG",
-      "home": "DET",
-      "ascore": "0",
-      "hscore": "14",
-      "status": "Q2 · 0:02",
-      "live": true
-    },
     {
       "away": "HOU",
       "home": "PHI",
@@ -126,6 +118,14 @@
       "home": "DAL",
       "ascore": "30",
       "hscore": "24",
+      "status": "FINAL",
+      "live": false
+    },
+    {
+      "away": "NYG",
+      "home": "DET",
+      "ascore": "10",
+      "hscore": "17",
       "status": "FINAL",
       "live": false
     }
