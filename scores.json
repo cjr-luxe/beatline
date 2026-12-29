@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-28T19:38:27.951Z",
+  "generatedAt": "2026-12-29T02:39:54.489Z",
   "games": [
     {
       "away": "NYG",
       "home": "DET",
-      "ascore": "—",
-      "hscore": "—",
-      "status": "MON 8:15",
-      "live": false
+      "ascore": "0",
+      "hscore": "14",
+      "status": "Q2 · 0:02",
+      "live": true
     },
     {
       "away": "HOU",
