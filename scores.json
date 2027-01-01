@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-01T02:17:29.617Z",
+  "generatedAt": "2027-01-01T10:25:09.275Z",
   "games": [
     {
       "away": "BAL",
       "home": "CIN",
-      "ascore": "10",
-      "hscore": "7",
-      "status": "Q2 · 5:40",
-      "live": true
+      "ascore": "30",
+      "hscore": "37",
+      "status": "FINAL/OT",
+      "live": false
     },
     {
       "away": "WSH",
