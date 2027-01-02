@@ -1,14 +1,6 @@
 {
-  "generatedAt": "2027-01-02T00:21:13.255Z",
+  "generatedAt": "2027-01-02T07:19:07.101Z",
   "games": [
-    {
-      "away": "BAL",
-      "home": "CIN",
-      "ascore": "30",
-      "hscore": "37",
-      "status": "FINAL/OT",
-      "live": false
-    },
     {
       "away": "WSH",
       "home": "JAX",
@@ -23,6 +15,14 @@
       "ascore": "—",
       "hscore": "—",
       "status": "SAT 8:00",
+      "live": false
+    },
+    {
+      "away": "BAL",
+      "home": "CIN",
+      "ascore": "30",
+      "hscore": "37",
+      "status": "FINAL/OT",
       "live": false
     },
     {
